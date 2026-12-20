@@ -8,6 +8,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
+        applicationId 'io.github.ytseel.mpv.standalone'
         minSdkVersion 23
         targetSdk 36
 
