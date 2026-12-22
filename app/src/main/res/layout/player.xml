@@ -330,6 +330,20 @@
             android:orientation="horizontal">
 
             <Button
+                android:id="@+id/topOpenUrlBtn"
+                style="?buttonBarButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:minWidth="52dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="URL"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:contentDescription="@string/action_open_url" />
+
+            <Button
                 android:id="@+id/topSpeedBtn"
                 style="?buttonBarButtonStyle"
                 android:layout_width="wrap_content"

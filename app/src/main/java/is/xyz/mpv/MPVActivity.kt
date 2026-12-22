@@ -208,6 +208,16 @@ class MPVActivity : AppCompatActivity(), MPVLib.EventObserver, TouchGesturesObse
                 updateSubtitleSyncLabel()
             }
             syncCloseBtn.setOnClickListener { hideSubtitleSyncOverlay() }
+            topOpenUrlBtn.setOnClickListener {
+                val helper = Utils.OpenUrlDialog(this@MPVActivity)
+                with(helper) {
+                    builder.setPositiveButton(R.string.dialog_ok) { _, _ ->
+                        MPVLib.command(arrayOf("loadfile", helper.text, "replace"))
+                    }
+                    builder.setNegativeButton(R.string.dialog_cancel) { dialog, _ -> dialog.cancel() }
+                    create().show()
+                }
+            }
             topSpeedBtn.setOnClickListener { showOverlaySpeedDialog() }
             topLockBtn.setOnClickListener { lockUI() }
             topPiPBtn.setOnClickListener { goIntoPiP() }
